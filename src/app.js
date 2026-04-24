@@ -1,3 +1,5 @@
+const db = require("../db");
+
 require("dotenv").config();
 
 const express = require("express");
